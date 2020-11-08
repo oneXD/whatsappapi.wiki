@@ -1,4 +1,4 @@
-# Whatsappy
+# WhatsappAPI
 
 A Whatsapp API writed in python
 
@@ -7,7 +7,8 @@ A Whatsapp API writed in python
 ## SETUP
 
 #### Start Whatsapp Web
-> WhatsappAPI.setup()
+> WhatsappAPI.setup(browser)
+> Accepted Browser: chrome, firefox
 
 ## PAGE CONTROL
 
