@@ -19,20 +19,23 @@ A Whatsapp API writed in python
 
 ## SEND THINGS
 
+### Find Contact
+> WhatsappAPI.find_contact(contact)
+
 #### Send Text Message
-> WhatsappAPI.send_text_message(contact, message)
+> WhatsappAPI.send_text_message(message)
 
 #### Send Images
-> WhatsappAPI.send_image(contact, path)
+> WhatsappAPI.send_image(path)
 
 #### Send Documents
-> WhatsappAPI.send_document(contact, path)
+> WhatsappAPI.send_document(path)
 
 #### Take a shot using camera and send
-> WhatsappAPI.take_shot(contact)
+> WhatsappAPI.take_shot()
 
 #### Send a contact
-> WhatsappAPI.send_contact(contact, sendthiscontact)
+> WhatsappAPI.send_contact(sendthiscontact)
 
 ## PROFILE CONTROL
 
@@ -48,10 +51,10 @@ A Whatsapp API writed in python
 ## CONTACT CONTROL
 
 #### Block A Contact
-> WhatsappAPI.block_contact(contact)
+> WhatsappAPI.block_contact()
 
 #### Unblock Contact
-> WhatsappAPI.unblock_contact(contact)
+> WhatsappAPI.unblock_contact()
 
 ## OTHER THINGS
 
